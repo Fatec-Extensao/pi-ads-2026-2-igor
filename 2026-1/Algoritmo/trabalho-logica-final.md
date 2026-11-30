@@ -50,75 +50,43 @@ As regras utilizadas foram: gerar exatamente dez senhas, cada uma com oito carac
 
 ## 2.2 Algoritmo em VisualG
 
+```text
 algoritmo "Gerador de Senhas"
-
 var
-
 categoria: caractere
-
 caracteres: caractere
-
 senha: caractere
-
 senhas: vetor[1..10] de caractere
-
 i, j, posicao: inteiro
-
 inicio
-
 caracteres <- "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789@!#"
-
 repita
-
 escreval("Informe a categoria do usuario:")
-
 escreval("P - Professor")
-
 escreval("A - Aluno")
-
 escreval("F - Funcionario")
-
 leia(categoria)
-
 categoria <- maiusc(categoria)
-
 se (categoria <> "P") e (categoria <> "A") e (categoria <> "F") entao
-
 escreval("Categoria invalida! Digite apenas P, A ou F.")
-
 fimse
-
 ate (categoria = "P") ou (categoria = "A") ou (categoria = "F")
-
 para i de 1 ate 10 faca
-
 senha <- categoria
-
 para j de 2 ate 8 faca
-
 aleatorio 1, 39
-
 leia(posicao)
-
 senha <- senha + copia(caracteres, posicao, 1)
-
 fimpara
-
 senhas[i] <- senha
-
 fimpara
-
 aleatorio off
-
 escreval("Senhas geradas:")
-
 para i de 1 ate 10 faca
-
 escreval(i, " - ", senhas[i])
-
 fimpara
-
 fimalgoritmo
+```
 
 ## 2.3 Fluxograma
 

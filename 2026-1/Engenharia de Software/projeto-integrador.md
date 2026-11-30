@@ -72,71 +72,18 @@ Colaborador
 
 User stories
 
-Ator
-
-Requisito Funcional
-
-O que esperar que aconteça
-
-Colaborador
-
-Cadastrar categorias de participantes
-
-O colaborar cadastra através de um formulário a categoria de participante
-
-Colaborador
-
-Cadastrar pesquisa
-
-O colaborador preenche um formulário para cadastrar as pesquisas.
-
-Colaborador
-
-Cadastrar perguntas e respostas
-
-O colaborar cria em um formulário as perguntas e suas respectivas respostas
-
-Colaborador
-
-Cadastrar questionário
-
-O colaborador cria um questionário para alguma categoria cadastrada escolhendo as perguntas com suas respostas cadastradas
-
-Colaborador
-
-Cadastrar senhas anônimas
-
-O sistema através de um botão, gerará senhas anônimas para cada categoria
-
-Colaborador
-
-Monitorar Participação
-
-Em tempo real, o banco traz dos sistemas os formulários já preenchidos
-
-Colaborador
-
-Gerar relatórios
-
-Através de botões, o sistema gera relatórios
-
-Aluno/Professor
-
-Cadastro de usuário
-
-O professor e aluno se cadastram usando seu Email institucional e escolhendo sua categoria
-
-Aluno/Professor
-
-Requisita uma senha
-
-O sistema entrega uma senha anônima criada para aquela categoria e bloqueia de pedir outra
-
-Aluno/Professor
-
-Responder formulário
-
-Através da senha o aluno responde o formulário de sua categoria, a resposta vai ao banco e aquela senha é impossibilitada de uso
+| Ator | Requisito funcional | O que esperar que aconteça |
+| --- | --- | --- |
+| Colaborador | Cadastrar categorias de participantes | O colaborar cadastra através de um formulário a categoria de participante. |
+| Colaborador | Cadastrar pesquisa | O colaborador preenche um formulário para cadastrar as pesquisas. |
+| Colaborador | Cadastrar perguntas e respostas | O colaborar cria em um formulário as perguntas e suas respectivas respostas. |
+| Colaborador | Cadastrar questionário | O colaborador cria um questionário para alguma categoria cadastrada escolhendo as perguntas com suas respostas cadastradas. |
+| Colaborador | Cadastrar senhas anônimas | O sistema através de um botão, gerará senhas anônimas para cada categoria. |
+| Colaborador | Monitorar participação | Em tempo real, o banco traz dos sistemas os formulários já preenchidos. |
+| Colaborador | Gerar relatórios | Através de botões, o sistema gera relatórios. |
+| Aluno/Professor | Cadastro de usuário | O professor e aluno se cadastram usando seu e-mail institucional e escolhendo sua categoria. |
+| Aluno/Professor | Requisitar uma senha | O sistema entrega uma senha anônima criada para aquela categoria e bloqueia de pedir outra. |
+| Aluno/Professor | Responder formulário | Através da senha o aluno responde o formulário de sua categoria, a resposta vai ao banco e aquela senha é impossibilitada de uso. |
 
 Requisitos de Segurança
 
