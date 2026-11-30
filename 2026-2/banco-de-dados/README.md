@@ -6,6 +6,7 @@ Esta pasta documenta o modelo físico e scripts acadêmicos para o Sistema Web p
 
 ## Artefatos
 
+- [Modelo conceitual das entidades e relacionamentos (`modelo-conceitual.svg`)](./modelo-conceitual.svg).
 - [Schema físico PostgreSQL (`schema.sql`)](./schema.sql): tabelas, chaves, restrições, funções e gatilhos para o modelo acadêmico.
 - [Povoamento e consultas (`queries.sql`)](./queries.sql): dados totalmente fictícios e consultas agregadas para relatórios.
 
